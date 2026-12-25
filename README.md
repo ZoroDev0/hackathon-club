@@ -33,5 +33,28 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zorodev-studio"><img src="assets/btn-studio.svg" height="50" alt="More from Zorodev"></a>
+  <a href="https://github.com/ZoroDev0"><img src="assets/btn-studio.svg" height="50" alt="More from Zoro"></a>
 </p>
+
+<details>
+<summary>Read this page as text</summary>
+
+**hackathon-club**: Hackathon Club: the legacy of builders.
+
+**What it does**
+
+- **Campus walk**: Scroll through the gate and across campus
+- **Hall of fame**: The club's winners and their projects
+- **Hackathon finder**: Hackathons around the world on a globe
+- **Countdown**: Time left to the next event
+- **3D trophy**: The legacy cup, rendered live
+
+**Built with:** Next.js, TypeScript, three.js
+
+**Status:** Live demo coming soon
+
+**Source code:** private. This page shows what it is, how it looks and where it runs.
+
+**Contact:** [zorodev.exe@gmail.com](mailto:zorodev.exe@gmail.com?subject=hackathon-club)
+
+</details>
